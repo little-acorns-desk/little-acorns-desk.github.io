@@ -1,0 +1,18 @@
+{
+  "protocol": "nsdeploy-link/v1",
+  "exports": [
+    {
+      "network": "little_acorns",
+      "front_man": "provider_desk",
+      "aliases": [
+        "little_acorns",
+        "provider_desk"
+      ],
+      "url": "little_acorns"
+    }
+  ],
+  "imports": [],
+  "link_updates": {
+    "mode": "browser-local"
+  }
+}
