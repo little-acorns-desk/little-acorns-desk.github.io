@@ -26,8 +26,8 @@
       ],
       "day_length": "full",
       "available_from": "2026-12-24",
-      "published_at": "2026-12-13T01:40:54.119Z",
-      "expires_at": "2026-12-27T01:40:54.119Z",
+      "published_at": "2026-12-13T01:46:25.586Z",
+      "expires_at": "2026-12-27T01:46:25.586Z",
       "waitlist_open": true,
       "waitlist_length": 0,
       "tour_slots": [
@@ -60,8 +60,8 @@
       ],
       "day_length": "full",
       "available_from": "2026-11-24",
-      "published_at": "2026-11-28T01:40:54.119Z",
-      "expires_at": "2026-12-12T01:40:54.119Z",
+      "published_at": "2026-11-28T01:46:25.586Z",
+      "expires_at": "2026-12-12T01:46:25.586Z",
       "waitlist_open": false,
       "waitlist_length": 0,
       "tour_slots": [],
@@ -79,8 +79,8 @@
       ],
       "day_length": "either",
       "available_from": "2027-01-04",
-      "published_at": "2026-12-02T01:40:54.119Z",
-      "expires_at": "2026-12-16T01:40:54.119Z",
+      "published_at": "2026-12-02T01:46:25.586Z",
+      "expires_at": "2026-12-16T01:46:25.586Z",
       "waitlist_open": true,
       "waitlist_length": 0,
       "tour_slots": [
@@ -94,6 +94,6 @@
       "notes": "Part-week preschool place."
     }
   ],
-  "generated_at": "2026-12-14T01:40:54.149Z",
+  "generated_at": "2026-12-14T01:46:25.766Z",
   "demo_seed": true
 }
