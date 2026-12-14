@@ -25,21 +25,21 @@
         "fri"
       ],
       "day_length": "full",
-      "available_from": "2026-12-22",
-      "published_at": "2026-12-11T11:17:00.037Z",
-      "expires_at": "2026-12-25T11:17:00.037Z",
+      "available_from": "2026-12-24",
+      "published_at": "2026-12-13T01:23:29.306Z",
+      "expires_at": "2026-12-27T01:23:29.306Z",
       "waitlist_open": true,
       "waitlist_length": 0,
       "tour_slots": [
         {
           "id": "aco-t1",
-          "starts_at": "2026-12-15T11:17:00.037Z",
+          "starts_at": "2026-12-17T17:00:00.000Z",
           "capacity": 2,
           "booked": 0
         },
         {
           "id": "aco-t2",
-          "starts_at": "2026-12-17T11:17:00.037Z",
+          "starts_at": "2026-12-19T17:00:00.000Z",
           "capacity": 2,
           "booked": 0
         }
@@ -59,9 +59,9 @@
         "fri"
       ],
       "day_length": "full",
-      "available_from": "2026-11-22",
-      "published_at": "2026-11-26T11:17:00.037Z",
-      "expires_at": "2026-12-10T11:17:00.037Z",
+      "available_from": "2026-11-24",
+      "published_at": "2026-11-28T01:23:29.306Z",
+      "expires_at": "2026-12-12T01:23:29.306Z",
       "waitlist_open": false,
       "waitlist_length": 0,
       "tour_slots": [],
@@ -78,15 +78,15 @@
         "fri"
       ],
       "day_length": "either",
-      "available_from": "2027-01-02",
-      "published_at": "2026-11-30T11:17:00.037Z",
-      "expires_at": "2026-12-14T11:17:00.037Z",
+      "available_from": "2027-01-04",
+      "published_at": "2026-12-02T01:23:29.306Z",
+      "expires_at": "2026-12-16T01:23:29.306Z",
       "waitlist_open": true,
       "waitlist_length": 0,
       "tour_slots": [
         {
           "id": "aco-t3",
-          "starts_at": "2026-12-16T11:17:00.037Z",
+          "starts_at": "2026-12-18T17:00:00.000Z",
           "capacity": 2,
           "booked": 0
         }
@@ -94,6 +94,6 @@
       "notes": "Part-week preschool place."
     }
   ],
-  "generated_at": "2026-12-12T11:17:00.072Z",
+  "generated_at": "2026-12-14T01:23:29.349Z",
   "demo_seed": true
 }
